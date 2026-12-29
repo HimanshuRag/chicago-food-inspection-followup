@@ -1,0 +1,16 @@
+inspection_type,inspections,evaluated,fails,fail_rate_evaluated_pct
+Canvass,28337,24236,5895,24.32
+License,7467,6164,1568,25.44
+Canvass Re-Inspection,7095,7037,814,11.57
+Complaint,5305,4898,1807,36.89
+Non-Inspection,3292,9,4,44.44
+Complaint Re-Inspection,2241,2212,306,13.83
+License Re-Inspection,1695,1682,137,8.15
+Short Form Complaint,1080,1062,142,13.37
+Recent Inspection,104,98,13,13.27
+Suspected Food Poisoning,48,47,18,38.3
+Suspected Food Poisoning Re-inspection,17,17,2,11.76
+Not Ready,7,0,0,
+Consultation,4,4,0,0.0
+ASSESSMENT,1,1,1,100.0
+Special Events (Festivals),1,1,0,0.0

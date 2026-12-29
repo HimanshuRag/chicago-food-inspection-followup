@@ -1,0 +1,27 @@
+{
+  "dataset": "Food Inspections",
+  "dataset_id": "4ijn-s7e5",
+  "publisher": "City of Chicago",
+  "portal": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
+  "scope": "inspection_date from 2023-01-01 through 2025-12-31",
+  "source_count": 56694,
+  "downloaded_rows": 56694,
+  "distinct_inspection_id": 56694,
+  "columns": [
+    "inspection_id",
+    "dba_name",
+    "aka_name",
+    "license_",
+    "facility_type",
+    "risk",
+    "address",
+    "zip",
+    "inspection_date",
+    "inspection_type",
+    "results",
+    "latitude",
+    "longitude"
+  ],
+  "downloaded_at_utc": "2026-12-29T17:06:00Z",
+  "note": "violations text is not downloaded; it is not used in this analysis. Source count checked with count(*) for the same date filter."
+}

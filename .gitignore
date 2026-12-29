@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*.duckdb
+outputs/*.duckdb.wal
+data/raw/*.csv
+data/raw/*.csv.gz
+data/raw/*.tmp

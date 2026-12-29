@@ -1,0 +1,4 @@
+risk,fails,clear_evaluated_followup,median_gap_days,followup_fail,followup_fail_rate_pct,within_14_of_followed_pct
+Risk 1 (High),8745,8467,7.0,1068,12.61,90.33
+Risk 2 (Medium),1441,1360,7.0,160,11.76,87.22
+Risk 3 (Low),473,432,8.0,44,10.19,74.12

@@ -1,0 +1,6 @@
+risk,inspections,evaluated,fails,fail_rate_evaluated_pct
+Risk 1 (High),45805,38878,8772,22.56
+Risk 2 (Medium),8216,6625,1453,21.93
+Risk 3 (Low),2631,1964,482,24.54
+All,29,0,0,
+Unspecified,13,1,0,0.0

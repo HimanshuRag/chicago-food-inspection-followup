@@ -1,0 +1,2 @@
+fails_with_usable_license,no_later_inspection,has_later_inspection,clear_followup,ambiguous_followup,followup_pass,followup_pass_w_conditions,followup_fail,followup_not_evaluated,next_is_reinspection,median_gap_days,avg_gap_days,p90_gap_days,within_14_days,within_30_days,over_30_days,over_90_days,within_14_of_followed_pct,next_reinspection_of_followed_pct,clear_evaluated_followup,followup_fail_rate_pct,followup_pass_or_conditional_pct
+10659,126,10533,10435,98,8246,741,1272,176,10246,7.0,12.7,15.0,9397,10049,484,156,89.21,97.28,10259,12.4,87.6

@@ -1,0 +1,12 @@
+check_name,result_value,treatment
+rows_loaded,56694,One row per inspection record
+duplicate_inspection_id,0,None expected; inspection_id is the record key
+missing_inspection_date,0,None expected
+outside_2023_2025,0,None expected; scope filter holds
+missing_license,2,Excluded from license-level follow-up and repeat-fail counts
+license_zero,162,Treated as no usable license; excluded from license-level follow-up
+missing_facility_type,249,Kept as Unspecified
+risk_missing_or_all,42,Kept; excluded from risk comparisons
+missing_zip,6,Kept; zip is not used in KPIs
+same_license_same_day_groups,386,Groups where one usable license has more than one inspection on the same date
+same_license_same_day_conflicting_results,342,Same-day groups with more than one distinct result; follow-up outcome is treated as ambiguous
